@@ -113,6 +113,11 @@ dsh-webauthn-host     被连的那台机器。提供那块「client 设置」区
 
 ## 设计依据
 
+本仓库自己的：
+- [`docs/CONTRACT.md`](docs/CONTRACT.md) —— **client ↔ host 的接口约定**。
+  写的是「说什么」：谁发起、三条通道、错误码怎么映射到用户能懂的话、
+  以及**哪三件事没定之前不许写代码**。
+
 以下文档在别的仓库里，但**决定了本仓库能做什么**：
 
 - [`dsh-webauthn-host/docs/CONNECTION.md`](https://github.com/Kihara777/dsh-webauthn-host/blob/main/docs/CONNECTION.md)
